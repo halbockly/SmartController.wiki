@@ -6,4 +6,4 @@
 # データ仕様
 * [ステータス](https://github.com/halbockly/SmartController/wiki/%E3%83%87%E3%83%BC%E3%82%BF%EF%BC%9A%E3%82%B9%E3%83%86%E3%83%BC%E3%82%BF%E3%82%B9)
 * [メッセージ](https://github.com/halbockly/SmartController/wiki/%E3%83%87%E3%83%BC%E3%82%BF%EF%BC%9A%E3%83%A1%E3%83%83%E3%82%BB%E3%83%BC%E3%82%B8)
-* 
+* [赤外線](https://github.com/halbockly/SmartController/wiki/%E3%83%87%E3%83%BC%E3%82%BF%EF%BC%9A%E8%B5%A4%E5%A4%96%E7%B7%9A)
