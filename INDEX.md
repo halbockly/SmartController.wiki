@@ -1,5 +1,6 @@
 # 連携サービス
 * [ngrok](https://github.com/halbockly/SmartController/wiki/ngrok)
+* [heroku](https://github.com/halbockly/SmartController/wiki/heroku)
 
 # 機能仕様
 * [システム連携](https://github.com/halbockly/SmartController/wiki/%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E9%80%A3%E6%90%BA)
