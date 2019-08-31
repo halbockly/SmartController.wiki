@@ -33,7 +33,7 @@ LINEは公開されているWebアプリケーションとしか連携できな�
   ngrokのアプリケーションを起動する際に表示されるURLを読み取ることで対応します。
 　`$ ./ngrok http 80 -log=stdout`で画面表示内容を標準出力に落とせるのでこれ読み取ります。
 
-### 出力ログ
+### 標準出力に出力される内容。
 INFO[08-31|21:07:15] open config file                         
     t=2019-08-31T21:07:15+0900 lvl=info msg="starting web service" obj=web addr=127.0.0.1:4040
     t=2019-08-31T21:07:16+0900 lvl=info msg="tunnel session started" obj=tunnels.session
