@@ -25,8 +25,8 @@ LINEは公開されているWebアプリケーションとしか連携できな�
 （たぶん自動での連携先切り替えはできない。
 
 ### 解決策⇒間にHeroku(URL固定)を挟む。
-　LINEは固定URLのHerokuへ連携し、HerokuからngrokのURLに連携させます。
-　HerokuはWebアプリケーションをデプロイする為のサーバーを提供してくれるサービスで
+　LINEは固定URLのHerokuへ連携し、HerokuからngrokのURLに連携させます。  
+　HerokuはWebアプリケーションをデプロイする為のサーバーを提供してくれるサービスで  
 　そのデプロイするアプリにngrokの接続先URLを変更する為の機能を持たせる事で対応します。
 
 ※ngrokのURLの取得方法について
