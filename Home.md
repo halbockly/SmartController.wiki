@@ -12,4 +12,4 @@
     * OFFタイマーで、眠りについてからエアコンをOFF
     * 時間帯タイマーで、毎日の操作を自動化
 
-![](https://github.com/halbockly/SmartController/wiki/images/ラズパイ内.png)
+![](https://github.com/halbockly/SmartController/blob/master/wiki/images/ラズパイ内.png)
