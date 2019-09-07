@@ -35,7 +35,7 @@
 * リモコン基盤操作 remoteController.py  
 担当：今田
 
-* LINE→heroku連携 Line Message API  
+* LINE→heroku連携 Line Message API 　とINEからの操作命令をngrokへ送信 
 担当：溜渕
 
 * 再起動復旧用のデーモン  
@@ -44,7 +44,7 @@
 * 管理画面 smartcontroller_Admin  
 担当：毛利
 
-* 再起動時復旧時のngrok→heroku連携　とngrokへの送信
+* 再起動時復旧時のngrok→heroku連携
    * ラズパイ側  
 　　担当：(今田)  
    * heroku側  
