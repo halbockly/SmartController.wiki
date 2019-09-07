@@ -35,7 +35,7 @@
 * リモコン基盤操作 remoteController.py  
 担当：今田
 
-* LINE→heroku連携 Line Message API
+* LINE→heroku連携 Line Message API  
 担当：溜渕
 
 * 再起動復旧用のデーモン  
