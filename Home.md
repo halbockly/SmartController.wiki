@@ -21,13 +21,13 @@
 
 # 現在の担当振り
 * コントローラ index.py  
-  担当：溜渕
+担当：溜渕
 
 * スイッチ機能 switch.py  
-  担当：菊池
+担当：菊池
 
 * タイマー機能 timer.py  
-　担当：菊池
+担当：菊池
 
 * ステータス管理 status.py  
 担当：溜渕
@@ -36,13 +36,13 @@
 担当：今田
 
 * LINE→heroku連携 Line Message API
-  担当：溜渕
+担当：溜渕
 
 * 再起動復旧用のデーモン  
-  担当：葛西
+担当：葛西
 
 * 管理画面 smartcontroller_Admin  
-  担当：毛利
+担当：毛利
 
 * 再起動時復旧時のngrok→heroku連携
    * ラズパイ側  
