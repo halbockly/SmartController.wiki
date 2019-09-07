@@ -18,3 +18,34 @@
 
 * ラズパイ内の機能連携
 ![](https://github.com/halbockly/SmartController/blob/master/wiki/images/ラズパイ内.png)
+
+#現在の担当振り
+* コントローラ index.py
+  担当：溜渕
+
+* スイッチ機能 switch.py
+  担当：菊池
+
+* タイマー機能 timer.py
+　担当：菊池
+
+* ステータス管理 status.py
+  担当：溜渕
+
+* リモコン基盤操作 remoteController.py
+　担当：今田
+
+* 再起動復旧用のデーモン
+  担当：葛西
+
+* LINE→heroku連携
+  担当：溜渕
+
+* 管理画面 smartcontroller_Admin
+  担当：毛利
+
+* 再起動時復旧時のngrok→heroku連携
+　・ラズパイ側
+　　担当：(今田)
+　・herok側
+　　担当：(今田)
