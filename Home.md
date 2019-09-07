@@ -21,7 +21,7 @@
 
 # 現在の担当振り
 * コントローラ index.py  
-担当：溜渕
+担当：前田
 
 * スイッチ機能 switch.py  
 担当：菊池
@@ -44,7 +44,7 @@
 * 管理画面 smartcontroller_Admin  
 担当：毛利
 
-* 再起動時復旧時のngrok→heroku連携
+* 再起動時復旧時のngrok→heroku連携　とngrokへの送信
    * ラズパイ側  
 　　担当：(今田)  
    * heroku側  
