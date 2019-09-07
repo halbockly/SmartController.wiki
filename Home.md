@@ -26,7 +26,7 @@
 * スイッチ機能 switch.py  
   担当：菊池
 
-* タイマー機能 timer.py
+* タイマー機能 timer.py  
 　担当：菊池
 
 * ステータス管理 status.py  
