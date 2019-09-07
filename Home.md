@@ -30,7 +30,7 @@
 担当：菊池
 
 * ステータス管理 status.py  
-担当：溜渕
+担当：菊池
 
 * リモコン基盤操作 remoteController.py  
 担当：今田
