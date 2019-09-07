@@ -12,6 +12,9 @@
     * OFFタイマーで、眠りについてからエアコンをOFF
     * 時間帯タイマーで、毎日の操作を自動化
 
+# 現時点の連携イメージとか
+* システム全体の連携
 ![](https://github.com/halbockly/SmartController/blob/master/wiki/images/全体イメージ.png)
 
+* ラズパイ内の機能連携
 ![](https://github.com/halbockly/SmartController/blob/master/wiki/images/ラズパイ内.png)
