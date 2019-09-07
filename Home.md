@@ -16,7 +16,7 @@
 * システム全体の連携
 ![](https://github.com/halbockly/SmartController/blob/master/wiki/images/全体イメージ.png)
 
-* ラズパイ内の機能連携
+* ラズパイ内Webアプリケーション部分の機能連携
 ![](https://github.com/halbockly/SmartController/blob/master/wiki/images/ラズパイ内.png)
 
 # 現在の担当振り
