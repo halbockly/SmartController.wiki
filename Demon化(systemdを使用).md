@@ -1,5 +1,5 @@
-デーモン化
-・unitファイルを作成
+#デーモン化
+#unitファイルを作成
 　ファイルの配置場所は、「/etc/systemd/system/」へ配置
 
 例）
@@ -16,10 +16,10 @@ Type=simple
 WantedBy=multi-user.target
 
 
-・上記ファイルが正常に設定されているかの確認
+#上記ファイルが正常に設定されているかの確認
 
 例）
-# systemctl list-unit-files --type=service
+ $ systemctl list-unit-files --type=service
 
 UNIT FILE                              STATE   
 (略)
@@ -27,11 +27,11 @@ UNIT FILE                              STATE
 (略)
 
 
-・デーモンとして動かす場合
+#デーモンとして動かす場合
 
-# systemctl enable *****.service
+ $ systemctl enable *****.service
 
 
-・正常に起動しているかの確認
+#正常に起動しているかの確認
 
-# systemctl status *****.service
+ $ systemctl status *****.service
