@@ -28,15 +28,15 @@
 
 5. 電源をONにする処理 <br><br>
 
-　　requests.getで {kadenId: 操作対象} {manipulateId: 1} を渡す。<br><br>
+　　kadenId、manipulateIdを渡す。<br><br>
 
 6. 電源をOFFにする処理 <br><br>
 
-　　requests.getで {kadenId: 操作対象} {manipulateId: 2} を渡す。<br><br>
+　　kadenId、manipulateIdを渡す。<br><br>
 
 7. タイマー設定画面 <br><br>
 
-　　・入　・・・　index.pyにgetで kadenId、timer_datetime、manipulateIdを渡す。<br>
-　　・切　・・・　index.pyにgetで kadenId、timer_datetime、manipulateIdを渡す。<br>
+　　・入　・・・　kadenId、timer_datetime、manipulateIdを渡す。<br>
+　　・切　・・・　kadenId、timer_datetime、manipulateIdを渡す。<br>
 　　※timer_datetimeは「2019-09-08T11:00」といった形式。<br>
 　　※manipulateIdは、3=タイマーON 4=タイマーOFF<br>
