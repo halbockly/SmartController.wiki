@@ -38,5 +38,3 @@
 
 　　・入　・・・　kadenId、timer_datetime、manipulateIdを渡して、結果を表示。<br>
 　　・切　・・・　kadenId、timer_datetime、manipulateIdを渡して、結果を表示。<br>
-　　※timer_datetimeは「2019-09-08T11:00」といった形式。<br>
-　　※manipulateIdは、3=タイマーON 4=タイマーOFF<br>
