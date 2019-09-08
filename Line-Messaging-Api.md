@@ -37,9 +37,8 @@
 　　requests.getで {kadenId: 操作対象} {manipulateId: 2} を渡す。<br><br>
 
 7. タイマー設定画面 <br>
-　　選んだ家電に対して、タイマー設定をする。<br>
 　　
-　　『7. タイマー設定画面』 <br>
+　『7. タイマー設定画面』 <br>
 　　・入　・・・　index.pyにgetで kadenId、timer_datetime、timer_manipulateIdを送る。<br>
 　　・切　・・・　index.pyにgetで kadenId、timer_datetime、timer_manipulateIdを送る。<br>
 　　※timer_datetimeは「2019-09-08T11:00」といった形式。<br>
