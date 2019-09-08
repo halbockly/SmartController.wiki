@@ -36,7 +36,7 @@
 
 7. タイマー設定画面 <br><br>
 
-　　・入　・・・　index.pyにgetで kadenId、timer_datetime、timer_manipulateIdを送る。<br>
-　　・切　・・・　index.pyにgetで kadenId、timer_datetime、timer_manipulateIdを送る。<br>
+　　・入　・・・　index.pyにgetで kadenId、timer_datetime、manipulateIdを渡す。<br>
+　　・切　・・・　index.pyにgetで kadenId、timer_datetime、manipulateIdを渡す。<br>
 　　※timer_datetimeは「2019-09-08T11:00」といった形式。<br>
-　　※timer_manipulateIdは、1=タイマーON 2=タイマーOFF<br>
+　　※manipulateIdは、3=タイマーON 4=タイマーOFF<br>
