@@ -1,21 +1,20 @@
 # 概要
-LINEからメッセージを受け取り、index.pyに渡すステータス詳細。
+LINEから操作情報を受け取り、index.pyに渡すステータス詳細。
 操作の流れはmessaging apiに記載してある。 <br><br>
 
 # データ型
-- kadenId = str 
+|kadenId|manipulateId|timer_datetime|
+|:--:|:--:|:--:|
+|str|int|str|
+|1   |0 (ステータス取得)|2019-09-08T11:00 |
+|2   |1 (電源ON)|2019-09-09T22:00  |
+|3   |2 (電源OFF)|  |
+|4   |3 (タイマーON)|  |
+|5   |4 (タイマーOFF)|  |
 
-   1~
 
-- manipulateId = int
-
-   0 = getStatus
-   1 = power_on
-   2 = power_off
-   3 = timer_on
-   4 = timer_off
-
-- timer_datetime = str
+- kadenIdは家電登録数で1から増えていく感じ
+- timer_datetimeは 「年」-「月」-「日」T「時間」:「分」 という形式でindex.pyに渡す。
 
 
 
