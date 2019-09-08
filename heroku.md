@@ -1,8 +1,8 @@
 # 概要
 LINEから操作情報を受け取り、index.pyに渡すステータス詳細。
-操作の流れはmessaging apiに記載してある。 <br><br>
+操作の流れはmessaging apiに記載してある。 <br><br><br>
 
-# データ型
+## データ型
 |kadenId|manipulateId|timer_datetime|
 |:--:|:--:|:--:|
 |str|int|str|
@@ -16,13 +16,13 @@ LINEから操作情報を受け取り、index.pyに渡すステータス詳細�
 - kadenIdは家電登録数で1から増えていく感じ
 - timer_datetimeは 「年」-「月」-「日」T「時間」:「分」 という形式でindex.pyに渡す。
 
+<br><br><br>
 
-
-# メニュー表示と同時にステータス取得→status.json更新
+## メニュー表示と同時にステータス取得→status.json更新
 
 
 ```py
-# index.pyで受け取るURL。ngrokで指定されたURL
+## index.pyで受け取るURL。ngrokで指定されたURL
 target_url = ''
 
 requests.get(
@@ -34,7 +34,9 @@ requests.get(
 
 ```
 
-# 電源ON,OFF
+<br><br><br>
+
+## 電源ON,OFF
 ```py
 target_url = ''
 
@@ -47,8 +49,9 @@ requests.get(
 )
 
 ```
+<br><br><br>
 
-# タイマーON,OFF
+## タイマーON,OFF
 ```py
 target_url = ''
 
@@ -62,3 +65,5 @@ requests.get(
 )
 
 ```
+
+<br><br><br>
