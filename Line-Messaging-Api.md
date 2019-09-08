@@ -6,7 +6,7 @@
 # 流れ
 1. メインメニュー <br><br>
 
-　　index.pyにgetで {'manipulateId': 0} を送り、status.jsonを更新<br>
+　　index.pyにgetで {'manipulateId': 0} を送り、status.jsonを更新し、メインメニューを返す。<br>
 
 　　　・家電操作　・・・　『2. 家電操作画面』を返す <br>
 　　　・状態確認　・・・　『3. 状態表示画面』へ。status等を取得し、表示する画面を返す <br><br>
