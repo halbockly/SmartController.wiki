@@ -39,6 +39,8 @@
 7. タイマー設定画面 <br>
 　　選んだ家電に対して、タイマー設定をする。<br>
 　　
-　　『7. タイマー設定画面』
-　　・入　・・・　index.pyにgetで {kadenId: 操作対象} {timer_datetime: 2019-09-08T11:00} {timer_manipulateId: 1}を送る
-　　・切　・・・　index.pyにgetで {kadenId: 操作対象} {timer_datetime: 2019-09-08T11:00} {timer_manipulateId: 2}を送る
+　　『7. タイマー設定画面』 
+　　・入　・・・　index.pyにgetで kadenId、timer_datetime、timer_manipulateIdを送る。
+　　・切　・・・　index.pyにgetで kadenId、timer_datetime、timer_manipulateIdを送る。
+　　※timer_datetimeは「2019-09-08T11:00」といった形式。
+　　※timer_manipulateIdは、1=タイマーON 2=タイマーOFF
