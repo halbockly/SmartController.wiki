@@ -6,7 +6,7 @@
 # 流れ
 1. メインメニュー <br><br>
 
-　　index.pyにgetで {'manipulateId': 0} を送り、status.jsonを更新し、メインメニューを返す。<br>
+　　index.pyにリクエスト送ってstatus.jsonを更新し、メインメニューを返す。<br>
 
 　　　・家電操作　・・・　『2. 家電操作画面』を返す <br>
 　　　・状態確認　・・・　『3. 状態表示画面』へ。status.jsonを参照し、表示する画面を返す <br><br>
@@ -28,11 +28,11 @@
 
 5. 電源をONにする処理 <br><br>
 
-　　kadenId、manipulateIdを渡す。<br><br>
+　　kadenId、manipulateIdを渡して、結果を表示。<br><br>
 
 6. 電源をOFFにする処理 <br><br>
 
-　　kadenId、manipulateIdを渡す。<br><br>
+　　kadenId、manipulateIdを渡して、結果を表示。<br><br>
 
 7. タイマー設定画面 <br><br>
 
