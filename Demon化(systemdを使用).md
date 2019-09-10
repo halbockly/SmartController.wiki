@@ -1,37 +1,49 @@
 # デーモン化
 ## unitファイルを作成
-　ファイルの配置場所は、「/etc/systemd/system/」へ配置
+* ファイルの配置場所は、「/etc/systemd/system/」へ配置
 
-例）
-ファイル名：*****.service
+　　例）
 
-[unit]
-Description = ****** ←サービス名
+　　ファイル名：*****.service
 
-[Service]
-ExecStart=python /home/pi/systemd/****.py ←実行したいプログラム
-Type=simple
 
-[Install]
-WantedBy=multi-user.target
+　　[unit]
+
+　　Description = ****** ←サービス名
+
+　　[Service]
+
+　　ExecStart=python /home/pi/systemd/****.py ←実行したいプログラム
+
+　　Type=simple
+
+　
+　[Install]
+
+　　WantedBy=multi-user.target
 
 
 ## 上記ファイルが正常に設定されているかの確認
 
-例）
- $ systemctl list-unit-files --type=service
+　例）
 
-UNIT FILE                              STATE   
-(略)
-*****.service                    disable  
-(略)
+ 　　$ systemctl list-unit-files --type=service
+
+
+　　UNIT FILE                              STATE   
+
+　　(略)
+
+　　*****.service                    disable  
+
+　　(略)
 
 
 ## デーモンとして動かす場合
 
- $ systemctl enable *****.service
+　　 $ systemctl enable *****.service
 
 
 ## 正常に起動しているかの確認
 
- $ systemctl status *****.service
+　　 $ systemctl status *****.service
