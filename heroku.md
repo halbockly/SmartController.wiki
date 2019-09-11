@@ -26,7 +26,7 @@ LINEから操作情報を受け取り、index.pyに渡すステータス詳細�
 target_url = ''
 
 requests.get(
-    target_url = '',
+    target_url,
     params={
         'manipulateId': 0
     }
@@ -41,7 +41,7 @@ requests.get(
 target_url = ''
 
 requests.get(
-    target_url = '',
+    target_url,
     params={
         'kadenId': kadenId,
         'manipulateId': 1 (or 2)
@@ -56,7 +56,7 @@ requests.get(
 target_url = ''
 
 requests.get(
-    target_url = '',
+    target_url,
     params={
         'kadenId': kadenId,
         'manipulateId': 3 (or 4),
