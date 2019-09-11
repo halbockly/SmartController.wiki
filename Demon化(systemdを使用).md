@@ -16,7 +16,7 @@
 
 　　[Service]
 
-　　ExecStart=python /home/pi/systemd/****.py ←実行したいプログラム
+　　ExecStart=python /home/pi/Smartcontroller/****.py ←実行したいプログラム
 
 　　Type=simple
 
