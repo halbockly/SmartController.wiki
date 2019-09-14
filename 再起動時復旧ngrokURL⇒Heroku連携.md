@@ -1,1 +1,28 @@
-pass
+# 概要
+ ngrokの再起動によって自動生成されたngrokのURLをHerokuに連携する。  
+  
+# 構成
+## ラズパイ側  
+### setNgrokUrlHeroku.py  
+  機能
+* ngrokのExeを起動する。
+* ngrok起動時に標準出力に出力されるURLを頑張って読み出す。
+* 頑張って読み出したURLをHerokuのWebApiに送信する。
+
+## クラウド層：Heroku側
+### getNgrokUrlHeroku.py  
+  機能
+* setNgrokUrlHeroku.pyから受信したURLを
+  HerokuのHeroku.pyから読み出せる位置に置く。
+　この中にURLルーティングも持たせてIndex.pyとは別ファイルで管理したい。
+
+## 課題 番号は優先度
+1. URLどうやって受け渡すか。  
+  Python的にはIniファイルとかって読みやすいのかな。
+  とっとと作ってHeroku.pyに連携する。
+
+1. 標準出力からURL読み出す部分が「多分できる」のまま止まってる。  
+  とっとと検証する。
+
+1. Heroku上にコントローラー二つ持たせられるかなどよくわかってない。  
+  近日中にHerokuのテスト環境を作って検証する。
