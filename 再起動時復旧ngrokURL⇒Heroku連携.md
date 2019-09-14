@@ -14,7 +14,7 @@
   機能
 * setNgrokUrlHeroku.pyから受信したURLを
   HerokuのHeroku.pyから読み出せる位置に置く。
-　この中にURLルーティングも持たせてIndex.pyとは別ファイルで管理したい。
+　この中にURLルーティングも持たせてHeroku.pyとは別ファイルで管理したい。（コンフリクト対策
 
 ## 課題 番号は優先度
 1. URLどこに置くか。  
