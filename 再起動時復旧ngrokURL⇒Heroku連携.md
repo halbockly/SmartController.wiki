@@ -30,12 +30,11 @@
 
 　　・実装サンプル
    ```py
-   import ConfigParser
+import configparser
 
-   inifile = ConfigParser.SafeConfigParser()
-
-    inifile.read("./setting/ngrokToHeroku.ini")
-    return inifile.get("ngrok", "url")
+inifile = configparser.ConfigParser()
+inifile.read("./settings/ngrokToHeroku.ini")
+print(inifile.get("ngrok", "url"))
    ```
   
 ### ２. 標準出力からURL読み出す部分が「多分できる」のまま止まってる。  
