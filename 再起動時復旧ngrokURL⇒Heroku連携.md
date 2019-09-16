@@ -22,13 +22,13 @@
   とっとと作ってHeroku.pyに連携する。
   ⇒作成した。
 
-　　置き場所  
+　　・置き場所  
 
 　　　　プロジェクトのルート  
   　　　　　⇒Settings  
     　　　　　　⇒ngrokToHeroku.ini  
 
-　　実装サンプル
+　　・実装サンプル
 ```py
    import ConfigParser
 
