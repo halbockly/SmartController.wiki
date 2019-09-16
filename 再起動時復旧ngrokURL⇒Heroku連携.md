@@ -29,14 +29,14 @@
     　　　　　　⇒ngrokToHeroku.ini  
 
 　　・実装サンプル
-```py
+   ```py
    import ConfigParser
 
    inifile = ConfigParser.SafeConfigParser()
 
     inifile.read("./setting/ngrokToHeroku.ini")
     return inifile.get("ngrok", "url")
-```
+   ```
   
 ### ２. 標準出力からURL読み出す部分が「多分できる」のまま止まってる。  
   たぶんできるけどとっとと検証する。
