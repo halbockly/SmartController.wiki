@@ -17,12 +17,29 @@
 　この中にURLルーティングも持たせてHeroku.pyとは別ファイルで管理したい。（コンフリクト対策
 
 ## 課題 番号は優先度
-1. URLどこに置くか。  
+### １.URLどこに置くか。  
   Python的にはIniファイルとかって読みやすいのかな。
   とっとと作ってHeroku.pyに連携する。
+  ⇒作成した。
 
-1. 標準出力からURL読み出す部分が「多分できる」のまま止まってる。  
+　　置き場所  
+
+　　　　プロジェクトのルート  
+  　　　　　⇒Settings  
+    　　　　　　⇒ngrokToHeroku.ini  
+
+　　実装サンプル
+```py
+   import ConfigParser
+
+   inifile = ConfigParser.SafeConfigParser()
+
+    inifile.read("./setting/ngrokToHeroku.ini")
+    return inifile.get("ngrok", "url")
+```
+  
+### ２. 標準出力からURL読み出す部分が「多分できる」のまま止まってる。  
   たぶんできるけどとっとと検証する。
-
-1. Heroku上にコントローラー二つ持たせられるかなどよくわかってない。  
+  
+### ３. Heroku上にコントローラー二つ持たせられるかなどよくわかってない。  
   近日中にHerokuのテスト環境を作って検証する。
