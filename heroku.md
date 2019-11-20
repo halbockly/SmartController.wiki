@@ -5,7 +5,7 @@ LINEから操作情報を受け取り、index.pyに渡すステータス詳細�
 ## データ型
 |kadenId|manipulateId|timer_datetime|
 |:--:|:--:|:--:|
-|str|int|str|
+|str|str|str|
 |1   |0 (ステータス取得)||
 |2   |1 (電源ON)||
 |3   |2 (電源OFF)|  |
