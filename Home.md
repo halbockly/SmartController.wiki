@@ -19,6 +19,17 @@
 * ラズパイ内Webアプリケーション部分の機能連携
 ![](https://github.com/halbockly/SmartController/blob/master/wiki/images/ラズパイ内.png)
 
+# Python3必要ライブラリまとめ　（2020/2/16追加
+ライブラリインストールコマンド  
+`$ pip3 install ライブラリ名`
+
+* bottle
+* python-crontab
+* adrsirlib (physicalフォルダの中に直置き
+* smbus （インストール方法は下記のURLを参照  
+https://hatobus.hatenablog.jp/entry/2017/08/02/215135
+
+
 # 現在の担当振り
 * コントローラ index.py  
 担当：前田
