@@ -23,10 +23,10 @@
 ライブラリインストールコマンド  
 `$ pip3 install ライブラリ名`
 
-* bottle
-* python-crontab
-* adrsirlib (physicalフォルダの中に直置き
-* smbus （インストール方法は下記のURLを参照  
+* bottle : Webフレームワーク
+* python-crontab : timer.pyで使用するcron(スケジューラ)の制御ライブラリ
+* adrsirlib :赤外線基盤の制御ライブラリ (physicalフォルダの中に直置き  
+* smbus ：ラズベリーパイのピン制御用ライブラリ（インストール方法は下記のURLを参照  
 https://hatobus.hatenablog.jp/entry/2017/08/02/215135
 
 
