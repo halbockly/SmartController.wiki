@@ -4,7 +4,7 @@
 <table border="0"><tr>
  <td><img src="https://github.com/halbockly/SmartController/blob/master/wiki/images/image.png"></td>
  <td>←スマートコントローラはこちらから。<br>
-     LINEアプリのホーム⇒友達追加（人型アイコン）⇒QRコードで読み取り！</td>
+     LINEアプリのホーム⇒画面右上の友達追加（人型アイコン）⇒QRコードで読み取り！</td>
 </tr></table>
 
 # 機能一覧
