@@ -1,8 +1,11 @@
 # 概要
     ラズパイ + Bottle.py + ngrok + LINEを使ったスマートコントローラ。
     家電で使用するリモコンを統合し、LINE Botとの会話で家電を操作！
-
-![あなたのLINEアプリが家電リモコンになる！](https://github.com/halbockly/SmartController/blob/master/wiki/images/image.png)スマートコントローラはこちらから。
+<table border="0"><tr>
+ <td><img src="https://github.com/halbockly/SmartController/blob/master/wiki/images/image.png"></td>
+ <td>←スマートコントローラはこちらから。<br>
+     LINEアプリのホーム⇒友達追加（人型アイコン）⇒QRコードで読み取り！</td>
+</tr></table>
 
 # 機能一覧
 * スイッチ
